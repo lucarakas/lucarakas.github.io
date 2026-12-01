@@ -1,0 +1,6 @@
+body { background: #fff4d6; }
+.bobler { display: flex; flex-wrap: wrap; gap: 1.5rem; list-style: none; padding: 0; }
+.bobler li { flex: 1 1 14rem; padding: 1.5rem; border-radius: 1.5rem; color: #1b2430; transition: transform .2s; }
+.bobler li:hover { transform: rotate(-2deg); } 
+.bobler h2 { margin-top: 0; }
+.a { background: #bfe3ff; } .b { background: #ffc9d6; } .c { background: #c9f0c8; }

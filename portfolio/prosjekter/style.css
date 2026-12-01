@@ -1,0 +1,4 @@
+.galleri { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
+.galleri article { background: var(--flate); border: 2px solid var(--accent); border-radius: .75rem; padding: 1.5rem; }
+.galleri .stor { grid-column: 1 / -1; background: #e8f0fb; }  /* spenner over hele raden */
+.galleri h2 { margin-top: 0; }

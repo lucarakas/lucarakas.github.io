@@ -1,0 +1,5 @@
+body { background: #0f1b2d; color: #e8eef5; }
+main a { color: #9cc4ff; }
+.kort { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; list-style: none; padding: 0; }
+.kort li { background: #1a2d4a; border: 1px solid #35557f; border-radius: .5rem; padding: 1rem 1.25rem; }
+.kort h3 { margin-top: 0; }

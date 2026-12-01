@@ -1,0 +1,5 @@
+body { --bg: #fbf5ec; --flate: #fff; }
+main { max-width: 50rem; }
+.to-kolonner { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.to-kolonner section { background: var(--flate); border-left: 6px solid var(--accent); padding: 1rem 1.5rem; }
+@media (max-width: 40rem) { .to-kolonner { grid-template-columns: 1fr; } }
